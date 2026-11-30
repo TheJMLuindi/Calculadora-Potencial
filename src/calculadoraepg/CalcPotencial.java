@@ -245,7 +245,7 @@ txtEPG.setText(String.valueOf(epg));
 JOptionPane.showMessageDialog(null,
 "Por favor, introduzca solo números válidos en los campos.",
 "ERROR DE ENTRADA", JOptionPane.ERROR_MESSAGE);
-txtEPG.setText(" ");
+txtEPG.setText("");
 }
     }//GEN-LAST:event_btnOperacionActionPerformed
 
